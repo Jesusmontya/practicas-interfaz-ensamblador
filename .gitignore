@@ -1,0 +1,8 @@
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.tlog
+Debug/
+Release/
+x64/
