@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="10_CadenaDecimal/10_CadenaDecimal.vcxproj" Id="0543e160-99bd-49cb-81d5-279f28cbdc31" />
+</Solution>
